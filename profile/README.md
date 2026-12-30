@@ -1,4 +1,4 @@
-![Nomad Wallet. Your Bitcoin. Your node. Your legacy.](https://raw.githubusercontent.com/nomadwallet-io/.github/main/profile/home.webp)
+![Nomad Wallet. Your Bitcoin. Your node. Your legacy.](https://raw.githubusercontent.com/nomadwalletio/.github/main/profile/home.webp)
 
 **Nomad Wallet** connects your Android phone to your own Bitcoin node. Pair it with **Nomad Server** at home, then check payments on the go. Encrypted messages travel over Nostr, so you don’t need to open a port on your router.
 
